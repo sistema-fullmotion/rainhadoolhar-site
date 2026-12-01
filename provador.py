@@ -97,6 +97,7 @@ def render_provador(fotos, numero_e164, agenda_url):
     <div class="provador-escolhas">{_miniaturas_html(escolhidas)}<p>A Laryssa confirma o combo certo no WhatsApp</p></div>
     <a class="btn btn-whatsapp" href="{esc(zap)}" target="_blank" rel="noopener" data-cta="provador-whatsapp" data-provador-whatsapp>Quero esse olhar · WhatsApp</a>
     <p class="provador-agenda"><a href="{esc(agenda_url)}" target="_blank" rel="noopener" data-cta="provador-agenda">Prefiro escolher o horário na agenda</a></p>
+    <p class="provador-simulador"><a href="/simulador/" data-cta="provador-simulador">✨ Teste os cílios no seu rosto, com a sua selfie</a></p>
     <p class="selo">{esc(n['nota_google'])} no Google · {n['avaliacoes_google']} avaliações</p>
   </div>
   <script type="application/json" id="provador-dados">{json_txt}</script>

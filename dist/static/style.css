@@ -301,3 +301,34 @@ body.academy .barra-agendar{background:rgba(23,18,12,.97);border-top:1px solid v
 @media (prefers-reduced-motion:reduce){
   .ac-foto img,body.academy .btn{transition:none}
 }
+
+/* Simulador de cílios (/simulador/, 01/12/2026) */
+.simulador .sim-topo{text-align:center;padding-bottom:20px}
+.simulador .sim-topo p{margin-left:auto;margin-right:auto}
+.sim-logo{width:180px;margin:0 auto 18px}
+.sim-privado{font-size:15px;color:var(--suave)}
+.sim-area{display:grid;gap:24px;border-top:0;padding-top:8px}
+@media (min-width:860px){.sim-area{grid-template-columns:1.25fr 1fr;align-items:start}}
+.sim-palco{position:relative}
+.sim-enviar{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:320px;border:1px dashed var(--dourado);border-radius:22px;background:var(--branco);padding:24px;text-align:center;cursor:pointer}
+.sim-enviar[hidden]{display:none}
+.sim-enviar input{position:absolute;width:1px;height:1px;opacity:0}
+.sim-enviar small{color:var(--suave);font-size:14px}
+.sim-enviar:focus-within .btn{outline:2px solid var(--dourado-texto);outline-offset:3px}
+.sim-foto{position:relative;border-radius:22px;overflow:hidden;background:#000;--corte:0%}
+.sim-foto[hidden]{display:none}
+.sim-foto canvas{display:block;width:100%;height:auto}
+.sim-foto .sim-antes{position:absolute;inset:0;clip-path:inset(0 100% 0 0)}
+.sim-foto::after{content:"";position:absolute;top:0;bottom:0;left:var(--corte);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 6px rgba(0,0,0,.4);pointer-events:none}
+.sim-foto::before{content:"‹ ›";position:absolute;z-index:2;top:50%;left:var(--corte);width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;background:#fff;color:var(--dourado-texto);font:600 18px/38px var(--sans);text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.35);pointer-events:none}
+.sim-marca{position:absolute;top:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:rgba(58,49,38,.72);color:#fff;padding:4px 10px;border-radius:999px;pointer-events:none}
+.sim-marca-antes{left:10px}.sim-marca-depois{right:10px}
+.sim-regua{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.sim-aviso{min-height:1.6em;margin-top:10px;font-size:15px;color:var(--suave);text-align:center;max-width:none}
+.sim-controles{display:grid;gap:16px}
+.sim-resumo{font-size:15px;color:var(--suave);margin:0}
+.sim-resumo b{color:var(--tinta);font-weight:600}
+.sim-trocar{margin:0;text-align:center}
+.sim-trocar-btn{background:none;border:0;color:var(--dourado-texto);cursor:pointer;font-family:var(--sans)}
+.sim-nota{font-size:14px;color:var(--suave);margin:0}
+.provador-simulador{margin:10px 0 0;font-size:15px}

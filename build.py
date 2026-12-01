@@ -16,6 +16,7 @@ from data import NEGOCIO
 from images import faltando, otimizar, gerar_og, _achar
 from page_academy import render_academy
 from page_studio import render_studio
+from page_simulador import render_simulador
 
 RAIZ = Path(__file__).resolve().parent
 GTM_ID = None  # trocar pelo ID do container (formato "GTM-XXXXXXX") quando ele for criado
@@ -48,8 +49,10 @@ def build(saida: Path, pasta_fotos: Path, exigir_fotos: bool = True) -> None:
     if saida.exists():
         shutil.rmtree(saida)
     (saida / "academy").mkdir(parents=True)
+    (saida / "simulador").mkdir(parents=True)
     shutil.copytree(RAIZ / "static", saida / "static")
-    estaticos = (RAIZ / "static" / "style.css").read_bytes() + (RAIZ / "static" / "provador.js").read_bytes()
+    estaticos = ((RAIZ / "static" / "style.css").read_bytes() + (RAIZ / "static" / "provador.js").read_bytes()
+                 + (RAIZ / "static" / "simulador.js").read_bytes() + (RAIZ / "static" / "simulador-pagina.js").read_bytes())
     css_versao = hashlib.sha1(estaticos).hexdigest()[:8]
 
     fotos = {}
@@ -63,6 +66,7 @@ def build(saida: Path, pasta_fotos: Path, exigir_fotos: bool = True) -> None:
     paginas = {
         saida / "index.html": render_studio(fotos, css_versao=css_versao, gtm_id=GTM_ID),
         saida / "academy" / "index.html": render_academy(fotos, css_versao=css_versao, gtm_id=GTM_ID),
+        saida / "simulador" / "index.html": render_simulador(css_versao=css_versao, gtm_id=GTM_ID),
     }
     for caminho, conteudo in paginas.items():
         proibidos = verificar_texto(_texto_visivel(conteudo))

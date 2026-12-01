@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulador de cílios no seu rosto | Rainha do Olhar</title>
+<meta name="description" content="Tire uma selfie e teste no seu rosto o volume brasileiro, o egípcio, o mega volume e o efeito molhado, com desenho, curvatura, cor e tamanho. A foto fica só no seu celular.">
+<link rel="canonical" href="https://rainhadoolhar.com.br/simulador/">
+<meta property="og:title" content="Simulador de cílios no seu rosto | Rainha do Olhar">
+<meta property="og:description" content="Tire uma selfie e teste no seu rosto o volume brasileiro, o egípcio, o mega volume e o efeito molhado, com desenho, curvatura, cor e tamanho. A foto fica só no seu celular.">
+<meta property="og:url" content="https://rainhadoolhar.com.br/simulador/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rainhadoolhar.com.br/img/og.jpg">
+<meta name="theme-color" content="#F6F1E7">
+<link rel="icon" type="image/png" href="/static/logo-monograma.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Jost:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/static/style.css?v=f74eb312">
+
+</head>
+<body>
+<main class="simulador">
+<section class="sim-topo">
+  <a href="/"><img class="sim-logo" src="/static/logo-lockup.png" alt="Rainha do Olhar Studio e Academy" width="398" height="178"></a>
+  <p class="eyebrow">Simulador de cílios</p>
+  <h1>Teste os cílios <em>no seu rosto.</em></h1>
+  <p class="lead">Tire uma selfie de frente, com boa luz e olhando para a câmera. Depois é só tocar nas opções e ver como fica.</p>
+  <p class="sim-privado">🔒 A foto fica só no seu celular. Nada é enviado para ninguém.</p>
+</section>
+<section class="sim-area">
+  <div class="sim-palco" data-sim-palco>
+    <label class="sim-enviar">
+      <input type="file" accept="image/*" capture="user" data-sim-arquivo>
+      <span class="btn btn-primario">Tirar selfie ou escolher foto</span>
+      <small>Funciona melhor sem óculos e com o rosto inteiro na foto</small>
+    </label>
+    <div class="sim-foto" hidden data-sim-foto>
+      <canvas data-sim-depois aria-label="Sua foto com os cílios escolhidos"></canvas>
+      <canvas class="sim-antes" data-sim-antes aria-hidden="true"></canvas>
+      <span class="sim-marca sim-marca-antes">Antes</span><span class="sim-marca sim-marca-depois">Depois</span>
+      <input class="sim-regua" type="range" min="0" max="100" value="50" aria-label="Arraste para comparar antes e depois" data-sim-regua>
+    </div>
+    <p class="sim-aviso" role="status" aria-live="polite" data-sim-aviso></p>
+  </div>
+  <div class="provador-controles sim-controles">
+    <div class="provador-grupo" role="group" aria-label="Técnica"><p class="provador-rotulo">Técnica</p><div class="provador-opcoes" data-sim-grupo="tecnica" data-sim-inicial="egipcio"></div></div><div class="provador-grupo" role="group" aria-label="Desenho"><p class="provador-rotulo">Desenho</p><div class="provador-opcoes" data-sim-grupo="desenho" data-sim-inicial="natural"></div></div><div class="provador-grupo" role="group" aria-label="Curvatura"><p class="provador-rotulo">Curvatura</p><div class="provador-opcoes" data-sim-grupo="curvatura" data-sim-inicial="D"></div></div><div class="provador-grupo" role="group" aria-label="Cor"><p class="provador-rotulo">Cor</p><div class="provador-opcoes" data-sim-grupo="cor" data-sim-inicial="preto"></div></div><div class="provador-grupo" role="group" aria-label="Tamanho"><p class="provador-rotulo">Tamanho</p><div class="provador-opcoes" data-sim-grupo="tamanho" data-sim-inicial="medio"></div></div>
+    <p class="sim-resumo">Seu olhar: <b data-sim-resumo aria-live="polite"></b></p>
+    <a class="btn btn-whatsapp" href="https://wa.me/5521967748281?text=Oi%2C%20Laryssa%21%20Testei%20o%20simulador%20de%20c%C3%ADlios%20do%20site%20e%20quero%20agendar." target="_blank" rel="noopener" data-cta="simulador-whatsapp" data-sim-whatsapp>Quero esse olhar · WhatsApp</a>
+    <p class="sim-trocar"><button type="button" class="btn-texto sim-trocar-btn" data-sim-trocar hidden>Trocar a foto</button></p>
+    <p class="sim-nota">É uma simulação para você ter uma ideia. No atendimento a Laryssa define com você o desenho certo pelo formato do seu olho e pelos seus fios naturais.</p>
+  </div>
+</section>
+</main>
+<footer class="rodape">
+  <img src="/static/logo-monograma.png" alt="" width="46" height="50">
+  <p>Rainha do Olhar · Studio &amp; Academy</p>
+  <p><a href="/">Studio</a> · <a href="https://www.instagram.com/rainhadoolhar_/" target="_blank" rel="noopener">@rainhadoolhar_</a> · <a href="/academy/">Academy</a></p>
+</footer>
+<script type="module" src="/static/simulador-pagina.js?v=f74eb312"></script>
+</body>
+</html>
