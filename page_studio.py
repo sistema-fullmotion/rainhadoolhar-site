@@ -66,6 +66,7 @@ def _servicos(fotos):
   <div class="categorias">{"".join(b for b in blocos if b)}</div>
   <div class="centro">
     {cta(MAAPP, "Agendar horário", "servicos")}
+    <p class="mais-instagram"><a href="/static/catalogo-rainha-do-olhar.pdf" target="_blank" rel="noopener" data-rastreio="catalogo_pdf">Ver o catálogo completo com fotos e valores (PDF)</a></p>
     <p class="mais-instagram"><a href="{esc(NEGOCIO['instagram_url'])}" target="_blank" rel="noopener">Ver mais no Instagram @{esc(NEGOCIO['instagram_usuario'])}</a></p>
   </div>
 </section>'''
